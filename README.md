@@ -3,6 +3,6 @@
 # Jasmine Mbele-Pitts
 
 # How to Run
-'''
+```
 python3 clean.py
-'''
+```
